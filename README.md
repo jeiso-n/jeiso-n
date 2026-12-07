@@ -1,10 +1,16 @@
 ### Hi there 👋
 
-I'm Jeison, a Software Engineer From Victoria University. I build tools, websites, and I break things in my Kali lab to learn Cyber Security.
+I'm Jeison, a Software Engineer | Victoria University's developers Community Organizer.
 
-🔨Build during the day | 🔒Cyber Security researcher by night
-      Also a content creator at https://www.youtube.com/@jeiso_n
+🔨Build during the day | 🔒Cyber Security enthusiast by night.
 
-### Let me teach you what i know at my...
+       Also a content creator at Youtube
+      
+### Learn MySql Database Programming...
 
-[Youtube](https://www.youtube.com/@jeiso_n)
+<img width="1108" height="612" alt="Screenshot 2026-12-07 213419" src="https://github.com/user-attachments/assets/1efa7da8-9dec-4d3c-bad0-d8e03e141c29" />
+
+    Visit my Portfolio, view with pc for best experience🙂
+<img width="1365" height="682" alt="Screenshot 2026-12-07 214354" src="https://github.com/user-attachments/assets/35139962-02fa-4b5f-b6dc-c9d6d3d9334d" />
+
+
